@@ -10,8 +10,8 @@
     "react-scripts": "^5.0.0"
   },
   "scripts": {
-    "start": "set PORT=3006 && react-scripts start PORT=3006",
-    "build": "BUILD_PATH=../server/public react-scripts build",
+    "start": "node init && set PORT=3006 && react-scripts start PORT=3006",
+    "build": "node init && BUILD_PATH=../server/public react-scripts build",
     "test": "jest --passWithNoTests",
     "eject": "react-scripts eject"
   },
